@@ -1,0 +1,15 @@
+body { background:white; color:black; font-family:Verdana,sans-serif; margin:0; }
+.jspsych-content { max-width:none; }
+.canvas { position:relative; width:min(1024px, 96vw, 128vh); aspect-ratio:4/3; container-type:inline-size; margin:auto; background:white; }
+.canvas > * { position:absolute; transform:translate(-50%,-50%); box-sizing:border-box; }
+.statement { width:40%; height:18%; display:flex; align-items:center; justify-content:center; text-align:center; font-size:2.25cqw; line-height:1.35; }
+.face { left:20%;top:40%;width:30%;height:30%;object-fit:contain; }
+.bubble { left:65%;top:35%;width:60%;height:50%;object-fit:contain; }
+.question { left:50%;top:70%;font-weight:bold;font-size:2.25cqw;width:90%; }
+.scale { left:50%;top:80%;width:66%;display:flex;justify-content:center;gap:8px;align-items:center;font-size:1.5cqw; }
+.scale button { font:inherit; min-width:32px; padding:7px; cursor:pointer; }
+.scale span { width:100px; text-align:center; }
+.instructions { font-family:'Courier New',monospace;font-size:2.25cqw; left:50%;top:45%;width:85%;white-space:pre-line;line-height:1.5; }
+.nav { left:50%;top:90%;width:95%;font-family:'Courier New',monospace;font-size:1.5cqw; }
+.demographics { text-align:left; font-size:16px; width:min(800px,90vw); }
+.demographics label { display:block;margin:24px 0; }

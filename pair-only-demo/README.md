@@ -1,0 +1,7 @@
+# Experiment 4 – Pairing Only technical demo
+
+Open `index.html` using VS Code Live Server, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000. Internet access is needed for the pinned jsPsych CDN dependencies. Use a dummy Prolific ID for testing. No responses are transmitted or persisted; jsPsych keeps data in memory during the session.
+
+GitHub Pages: upload the contents of this folder to the repository root, then select Settings → Pages → Deploy from a branch → main → /(root) → Save. Confirm permission to publicly host the original images before uploading the images directory. The supplied images are unchanged. This is a technical demo, not ready for recruitment; consent, debriefing, ethics approval, secure data storage and recruitment integration are outside this version.
+
+Original Inquisit script: 12 exposure trials (1000 ms blank + 2500 ms stimulus), 24 pairing trials (1000 + 4500 ms), 24 self-paced judgement trials (1000 ms blank before each). All 48 original statements and 11 instruction pages are retained. The demo adapts the 1024×768 canvas to fit the browser; fonts, form controls and picture scaling are approximate. A numeric `?subject=1` or `?subject=2` selects the two counterbalance groups; otherwise a group is randomly selected. Original study used subject-number-based allocation. No claims are made about millisecond accuracy across browsers.
